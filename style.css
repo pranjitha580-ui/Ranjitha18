@@ -1,0 +1,163 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: "Arial", sans-serif;
+
+}
+
+body {
+
+  display: flex;
+
+  background: #f9f9f9;
+
+  color: #333;
+
+  min-height: 100vh;
+
+  flex-direction: column;
+
+}
+
+/* HEADER */
+
+header {
+
+  background: #e6b8a2;
+
+  text-align: center;
+
+  padding: 2rem 1rem;
+
+}
+
+header h1 {
+
+  font-size: 2.5rem;
+
+  color: #222;
+
+}
+
+header p {
+
+  font-size: 1.2rem;
+
+  color: #444;
+
+}
+
+/* LAYOUT */
+
+aside {
+
+  width: 25%;
+
+  background: #5a8d8d;
+
+  color: white;
+
+  padding: 1.5rem;
+
+  float: left;
+
+}
+
+aside h2 {
+
+  margin: 1rem 0 0.5rem;
+
+  border-bottom: 2px solid white;
+
+  display: inline-block;
+
+  padding-bottom: 3px;
+
+}
+
+aside ul {
+
+  margin-left: 1rem;
+
+}
+
+aside p, aside li {
+
+  margin: 0.3rem 0;
+
+  font-size: 0.95rem;
+
+}
+
+/* MAIN CONTENT */
+
+main {
+
+  width: 75%;
+
+  padding: 2rem;
+
+}
+
+main h2 {
+
+  margin-bottom: 0.5rem;
+
+  color: #444;
+
+}
+
+main .card {
+
+  background: #fff;
+
+  padding: 1rem;
+
+  margin-bottom: 1rem;
+
+  border-left: 5px solid #5a8d8d;
+
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+
+}
+
+main ul {
+
+  margin: 0.5rem 0 1rem 1.5rem;
+
+}
+
+/* FOOTER */
+
+footer {
+
+  text-align: center;
+
+  background: #333;
+
+  color: white;
+
+  padding: 1rem;
+
+  margin-top: auto;
+
+}
+
+/* Hover effect */
+
+main ul li:hover {
+
+  color: #e67e22;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
